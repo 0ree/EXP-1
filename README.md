@@ -1,4 +1,4 @@
-<img width="1397" height="746" alt="image" src="https://github.com/user-attachments/assets/598f8fb7-30cb-4397-af66-261604cd9af8" />## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
+KIRCHHOFF'S LAWS
 
 | **Name:** | Preetish R E | **Reg. No.:** | 26016792 |
 |---|---|---|---|
